@@ -10,26 +10,20 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "0.4.1",
-    "@emnapi/core": "^1.11.3",
-    "@emnapi/runtime": "^1.11.3",
-    "@opentelemetry/api": "^1.9.1",
-    "@opentelemetry/core": "^2.12.0",
-    "@sentry/astro": "^10.75.0",
+    "@astrojs/markdown-satteri": "^0.4.10",
+    "@sentry/astro": "^11.20.0",
     "@spotlightjs/astro": "^3.2.6",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "7.3.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.13",
     "astro-font": "^1.2.0",
     "astro-icon": "^1.2.0",
     "class-variance-authority": "^0.7.1",
-    "node-addon-api": "^8.9.2",
-    "node-gyp": "^12.4.0",
-    "sharp": "^0.35.4",
-    "tailwindcss": "^4.3.3"
+    "cookie": "^2.0.2",
+    "sharp": "^0.35.5",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.2",
-    "vite": "^8.3.4"
+    "vite": "^8.4.0"
   },
   "packageManager": "yarn@4.19.0"
 }

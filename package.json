@@ -7,8 +7,6 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "upgrade": "corepack prepare pnpm@latest --activate && pnpm dlx @astrojs/upgrade",
-    "upgrade-bun": "bun upgrade && bun update && bunx @astrojs/upgrade",
     "astro": "astro"
   },
   "dependencies": {
@@ -32,5 +30,6 @@
   "devDependencies": {
     "@types/bun": "^1.4.2",
     "vite": "^8.3.4"
-  }
+  },
+  "packageManager": "yarn@4.19.0"
 }

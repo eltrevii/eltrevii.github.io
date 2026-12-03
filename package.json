@@ -11,8 +11,6 @@
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "^0.4.10",
-    "@sentry/astro": "^11.22.0",
-    "@spotlightjs/astro": "^3.2.6",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.14",
     "astro-font": "^1.2.0",
